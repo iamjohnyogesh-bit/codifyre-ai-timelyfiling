@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codifyre-timelyfiling"
+version = "0.1.0"
+description = "Filing and appeal deadlines per payer in calendar or business days, with US federal holidays."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Yogesh Ramasubbu" }]
+keywords = ["rcm", "medical-billing", "deadlines", "business-days", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Topic :: Office/Business :: Financial :: Accounting",
+]
+dependencies = []
+
+[project.scripts]
+timelyfiling = "timelyfiling.cli:main"
+
+[tool.setuptools]
+packages = ["timelyfiling"]
