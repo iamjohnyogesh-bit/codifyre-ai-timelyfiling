@@ -1,0 +1,7 @@
+claim_id,payer,service_date,billed
+C-1001,Aetna,2026-11-20,4800.00
+C-1002,Medicare,2026-01-15,1250.50
+C-1003,UnitedHealthcare,2026-11-02,980.00
+C-1004,Aetna,2025-09-01,320.00
+C-1005,Cigna,2026-09-25,2100.00
+C-1006,Medicare,2025-06-10,760.00
