@@ -1,0 +1,31 @@
+{
+  "default": {
+    "days": 90,
+    "basis": "calendar",
+    "kind": "initial",
+    "notes": "fallback when a payer is not listed"
+  },
+  "payers": [
+    {
+      "payer": "Aetna",
+      "days": 120,
+      "basis": "calendar",
+      "kind": "initial",
+      "notes": "commercial 120-day filing window"
+    },
+    {
+      "payer": "Medicare",
+      "days": 365,
+      "basis": "calendar",
+      "kind": "initial",
+      "notes": "12 months from the date of service"
+    },
+    {
+      "payer": "UnitedHealthcare",
+      "days": 60,
+      "basis": "business",
+      "kind": "appeal",
+      "notes": "60 business days for a first-level appeal"
+    }
+  ]
+}
